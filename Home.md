@@ -1,4 +1,6 @@
 Welcome to the rails-controller-testing wiki!
+
+```ruby
 RSpec.configure do |config|
   [:controller, :view, :request].each do |type|
     config.include ::Rails::Controller::Testing::TestProcess, :type => type
@@ -6,3 +8,4 @@ RSpec.configure do |config|
     config.include ::Rails::Controller::Testing::Integration, :type => type
   end
 end
+```
